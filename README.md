@@ -1,13 +1,13 @@
 # Ai-social-engineering-tabletop
-A breakdown of how an AI-driven social engineering attack unfolded during a live tabletop exercise, including the incident response steps taken and the progression of the attack chain.
+How an AI-driven social engineering attack unfolded during a live tabletop exercise, including the incident response steps taken and the progression of the attack.
 
-# Incident Response & Attack Analysis: AI-Enabled Social Engineering & Money Mule Simulation
+
 
 ## Executive Summary & Primary Recommendation
 
 **The single most effective control to break this attack chain is out-of-band verification and mandatory multi-factor authentication (MFA) enforcement.** 
 
-Organizations and individuals must enforce strict out-of-band verification (calling a known, verified phone number or using an independent secure channel) before transferring funds, sharing credentials, or altering financial account details. Pausing, separating the communication channels, and independently verifying requests completely neutralizes social engineering hooks, even when trust and emotional rapport have been artificially manufactured.
+For organizations or individuals to transfer money, provide credentials, or change information on their financial accounts, out-of-band verification should be put in place (phone call to a pre-known, verified phone number). A pause between conversations and separate communication channels makes any social engineering technique useless, regardless of the fact that trust or rapport has been created artificially.
 
 
 
@@ -40,4 +40,4 @@ This repository documents findings and mitigations from a live incident response
 
 ## What I Learned
 
-Participating in this live simulation provided a raw, real-world perspective on how fast a social engineering attack can escalate from a friendly message to severe financial and legal danger. It reinforced that cybersecurity isn't just about firewalls and code—it's deeply about human psychology, empathy, and building friction into processes before panic or trust overrides good judgment.
+Being part of this live simulation gave me an authentic insight into the speed at which social engineering can progress from a harmless interaction to something very dangerous from both a financial and legal point of view. It helped me understand that cybersecurity is not just about technology but also human psychology and empathy.
